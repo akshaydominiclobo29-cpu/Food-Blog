@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login – Akshay's Food Journal</title>
+  <style>
+    body { font-family: 'Jost', sans-serif; margin: 0; padding: 0; background: #dde8c8; color: #1a2e28; }
+    header { text-align: center; padding: 30px; border-bottom: 3px solid #2e7d6e; background: #ffffffdd; position: relative; }
+    header .home-btn { position: absolute; top: 22px; right: 20px; background: #2e7d6e; color: #fff; padding: 10px 16px; text-decoration: none; border-radius: 8px; font-size: 0.9em; transition: background 0.2s ease; }
+    header .home-btn:hover { background: #1f5c50; }
+    .container { max-width: 420px; margin: 60px auto; background: #ffffff; padding: 40px; border-radius: 16px; border: 1px solid #d4ddce; box-shadow: 0 18px 35px rgba(50, 82, 54, 0.08); }
+    h2 { color: #2e7d6e; text-align: center; margin-bottom: 24px; }
+    label { display: block; margin-bottom: 6px; font-size: 0.9em; font-weight: 700; color: #2e7d6e; }
+    input { width: 100%; padding: 12px; margin-bottom: 18px; border: 1px solid #c5d4bd; border-radius: 8px; font-size: 1em; box-sizing: border-box; color: #1a2e28; background: #f7faf2; }
+    input:focus { outline: none; border-color: #2e7d6e; box-shadow: 0 0 0 3px rgba(46, 125, 110, 0.15); }
+    .btn { width: 100%; background: #2e7d6e; color: #fff; padding: 12px; border: none; border-radius: 8px; font-size: 1em; cursor: pointer; transition: background 0.2s ease; }
+    .btn:hover { background: #1f5c50; }
+    .toggle { text-align: center; margin-top: 18px; font-size: 0.92em; color: #38614a; }
+    .toggle a { color: #2e7d6e; text-decoration: none; font-weight: 700; }
+    .divider { text-align: center; margin: 16px 0; color: #7c8f7f; font-size: 0.85em; }
+    footer { text-align: center; padding: 20px; background: #1a2e28; color: #dde8c8; margin-top: 60px; font-size: 0.85em; }
+  </style>
+</head>
+<body>
+
+<header>
+  <a href="index.html" class="home-btn">Home</a>
+  <h1>Food Journal</h1>
+  <p>Simple recipes, honest reviews, and food stories.</p>
+</header>
+
+<div class="container" id="formBox">
+
+  <!-- LOGIN FORM -->
+  <div id="loginForm">
+    <h2>Welcome Back</h2>
+
+    <label for="loginEmail">Email</label>
+    <input type="email" id="loginEmail" placeholder="you@example.com">
+
+    <label for="loginPassword">Password</label>
+    <input type="password" id="loginPassword" placeholder="Enter your password">
+
+    <button type="button" class="btn" onclick="goToBlog()">Log In</button>
+
+    <div class="divider">or</div>
+
+    <div class="toggle">
+      Don't have an account? <a href="#" onclick="toggle(); return false;">Sign Up</a>
+    </div>
+  </div>
+
+  <div id="signupForm" style="display:none;">
+    <h2>Create Account</h2>
+
+    <label for="signupName">Full Name</label>
+    <input type="text" id="signupName" placeholder="Full Name">
+
+    <label for="signupEmail">Email</label>
+    <input type="email" id="signupEmail" placeholder="you@example.com">
+
+    <label for="signupPassword">Password</label>
+    <input type="password" id="signupPassword" placeholder="Create a password">
+
+    <label for="signupConfirm">Confirm Password</label>
+    <input type="password" id="signupConfirm" placeholder="Repeat your password">
+
+    <button type="button" class="btn" onclick="goToBlog(); return false;">Sign Up</button>
+
+    <div class="divider">— or —</div>
+
+    <div class="toggle">
+      Already have an account? <a href="#" onclick="toggle(); return false;">Log In</a>
+    </div>
+  </div>
+
+</div>
+
+
+<footer>
+  <p>&copy; 2026 Akshay Dominic Lobo. All rights reserved.</p>
+</footer>
+
+<script>
+  function goToBlog() {
+    window.location.href = 'foodblog.html';
+  }
+
+  function toggle() {
+    var login = document.getElementById('loginForm');
+    var signup = document.getElementById('signupForm');
+    if (login.style.display === 'none') {
+      login.style.display = 'block';
+      signup.style.display = 'none';
+    } else {
+      login.style.display = 'none';
+      signup.style.display = 'block';
+    }
+  }
+</script>
+
+</body>
+</html>

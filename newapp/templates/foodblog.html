@@ -1,0 +1,82 @@
++{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Akshay's Food Journal</title>
+  <style>
+    body { font-family: 'Jost', sans-serif; margin: 0; padding: 0; background: #dde8c8; color: #1a2e28; }
+    header { text-align: center; padding: 30px; border-bottom: 3px solid #2e7d6e; position: relative; background: #ffffffdd; }
+    header .logout-btn { position: absolute; top: 20px; right: 20px; background: #2e7d6e; color: #fff; padding: 10px 20px; text-decoration: none; border-radius: 8px; font-size: 14px; transition: background 0.2s ease; }
+    header .logout-btn:hover { background: #1f5c50; }
+    h2 { color: #2e7d6e; margin-top: 40px; }
+    .container { max-width: 850px; margin: 0 auto; padding: 30px 24px 40px; }
+    img { width: 100%; max-height: 520px; object-fit: cover; border-radius: 24px; margin: 24px 0; }
+    .about { background: #ffffff; padding: 28px; border-radius: 20px; text-align: center; box-shadow: 0 16px 30px rgba(40, 76, 58, 0.08); }
+    .about img { width: 130px; height: 130px; object-fit: cover; border-radius: 50%; display: block; margin: 0 auto 20px; }
+    .post { background: #f7faf2; border-radius: 20px; padding: 22px; margin-bottom: 24px; box-shadow: 0 10px 22px rgba(45, 71, 51, 0.05); }
+    .post:last-child { margin-bottom: 36px; }
+    .post h3 { margin-top: 18px; color: #1a2e28; }
+    .btn { background: #2e7d6e; color: #fff; padding: 10px 22px; text-decoration: none; border-radius: 10px; display: inline-block; transition: background 0.2s ease; }
+    .btn:hover { background: #1f5c50; }
+    footer { text-align: center; padding: 24px; background: #1a2e28; color: #dde8c8; margin-top: 40px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <a href="index.html" class="logout-btn">Logout</a>
+  <h1>Food Journal</h1>
+  <p>Simple recipes, honest reviews, and food stories.</p>
+</header>
+
+<div class="container">
+
+  <img src="{% static 'images/mandi.jpeg' %}" alt="Food spread">
+  <p>Hi! I'm <strong>Akshay Dominic Lobo</strong>, a food enthusiast from Kerala who loves exploring recipes and discovering new flavors. Welcome to my little corner of the internet.</p>
+
+
+  <h2>Featured Recipe</h2>
+  <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=900&q=80" alt="Creamy Pasta">
+  <h3>Homemade Creamy Pasta</h3>
+  <p>A rich and creamy pasta made with garlic, parmesan, and fresh herbs. Ready in under 30 minutes and absolutely delicious.</p>
+
+
+  <h2>Recent Posts</h2>
+
+  <div class="post">
+    <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=900&q=80" alt="Margherita Pizza">
+    <h3>Classic Margherita Pizza</h3>
+    <p>Fresh mozzarella, ripe tomatoes, and basil on a perfectly crispy crust. A timeless classic made right at home.</p>
+  </div>
+
+  <div class="post">
+    <img src="{% static 'images/biriyani.jpeg' %}" alt="Kerala Biryani">
+    <h3>Kerala Chicken Biryani</h3>
+    <p>My amma's recipe — slow-cooked with whole spices, fried onions, and coconut milk-infused rice. Pure comfort food.</p>
+  </div>
+
+  <div class="post">
+    <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=900&q=80" alt="Lava Cake">
+    <h3>Chocolate Lava Cake</h3>
+    <p>Five ingredients, twelve minutes, and you get pure molten chocolate magic. The easiest impressive dessert ever.</p>
+  </div>
+
+  
+  <div class="about">
+    <img
+        src="{% static 'images/me.jpeg' %}" 
+        alt="Akshay Dominic Lobo" 
+      />
+    <h2 style="margin-top:0;">About Me</h2>
+    <p>I'm <strong>Akshay Dominic Lobo</strong>, a student from Kerala with a big love for food. This blog is my personal space to share recipes, honest reviews, and food stories from my kitchen and beyond.</p>
+  </div>
+
+</div>
+
+<footer>
+  <p>&copy; 2026 Akshay Dominic Lobo. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
